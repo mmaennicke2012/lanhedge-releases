@@ -5,6 +5,7 @@ Installierte Server holen neue Fassungen von hier und prüfen ihre Unterschrift.
 
 **Copyright © 2026 mmaennicke2012. Alle Rechte vorbehalten.** Kostenlos für die private Nutzung im eigenen Haushalt. Weitergabe, Verkauf, Veränderung und gewerbliche Nutzung sind nicht erlaubt.
 
+- [Anleitung zur Installation](ANLEITUNG.md)
 - [Nutzungsbedingungen](LIZENZ.txt)
 - [Lizenzen anderer Urheber](FREMDLIZENZEN.txt)
 
