@@ -1,0 +1,49 @@
+LanHedge
+Copyright © 2026 mmaennicke2012. Alle Rechte vorbehalten.
+
+NUTZUNGSBEDINGUNGEN
+
+1. Was erlaubt ist
+Du darfst LanHedge kostenlos für private, nicht gewerbliche Zwecke in deinem eigenen
+Haushalt installieren und benutzen, auf beliebig vielen deiner Geräte. Dazu gehören
+Sicherungskopien und die Updates, die LanHedge selbst von GitHub lädt.
+
+2. Was nicht erlaubt ist
+Ohne vorherige schriftliche Zustimmung des Rechteinhabers darfst du LanHedge nicht
+- weitergeben, erneut veröffentlichen, vermieten oder verkaufen,
+- verändern oder veränderte Fassungen verbreiten,
+- gewerblich, in Unternehmen oder für andere gegen Bezahlung einsetzen.
+Rechte, die dir das Gesetz zwingend gibt, bleiben davon unberührt, zum Beispiel aus den
+§§ 69d und 69e des deutschen Urheberrechtsgesetzes. Auch die Rechte, die die
+Nutzungsbedingungen von GitHub anderen GitHub-Nutzern geben, bleiben unberührt.
+
+3. Bestandteile anderer
+LanHedge enthält Software anderer Urheber. Für sie gelten allein deren Lizenzen, sie stehen
+in der Datei „fremdlizenzen.txt“. Die Bedingungen aus Abschnitt 1 und 2 schränken diese
+Lizenzen nicht ein.
+
+4. Kein vollständiger Schutz
+LanHedge erschwert den Zugang zu unerwünschten Inhalten, kann ihn aber nicht sicher
+verhindern. Es ersetzt weder die Aufsicht der Eltern noch einen Virenschutz. Sperrlisten
+können Seiten übersehen oder zu Unrecht sperren.
+
+LanHedge kann festhalten, welches Gerät wann welche Adresse aufgerufen hat. Wer es
+betreibt, ist selbst dafür verantwortlich, die Personen in seinem Netz darüber zu
+informieren und ihre Rechte zu beachten.
+
+5. Gewährleistung und Haftung
+LanHedge wird kostenlos und so überlassen, wie es ist. Es gibt keinen Anspruch auf
+Unterstützung, Updates oder ständige Verfügbarkeit.
+Der Rechteinhaber haftet unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei Schäden an
+Leben, Körper oder Gesundheit, bei arglistig verschwiegenen Mängeln und nach dem
+Produkthaftungsgesetz. Im Übrigen ist die Haftung ausgeschlossen.
+
+6. Namen und Marken
+LanHedge ist ein unabhängiges privates Projekt. Es steht in keiner Verbindung zu den
+Anbietern der Sperrlisten, zu uBlock Origin, Apple, AVM (FRITZ!Box), Microsoft, Google,
+Mozilla, Debian, Proxmox oder NLnet Labs (Unbound) und wird von ihnen weder unterstützt
+noch empfohlen. Alle genannten Namen und Marken gehören ihren jeweiligen Inhabern.
+
+7. Anwendbares Recht
+Es gilt deutsches Recht. Zwingende Verbraucherschutzvorschriften des Landes, in dem du
+wohnst, bleiben unberührt.
